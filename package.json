@@ -1,0 +1,13 @@
+{
+  "name": "pbm-practice",
+  "version": "1.0.0",
+  "description": "A tiny practice project for Proof by Morning. Its bugs were planted on purpose.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vitest": "5.1.2"
+  }
+}
