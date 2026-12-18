@@ -12,7 +12,7 @@ export function total(items: readonly CartItem[]): number {
   let sum = 0;
   for (const item of items) {
     if (item.discountPercent !== undefined && item.discountPercent > 0) {
-      sum += Math.round((item.price * (100 - item.discountPercent)) / 100);
+      sum += Math.round((item.price * item.quantity * (100 - item.discountPercent)) / 100);
     } else {
       sum += item.price * item.quantity;
     }
